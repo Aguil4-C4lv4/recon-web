@@ -1,0 +1,65 @@
+{
+  "target": "http://127.0.0.1:8080/, http://localhost:8081/, staging.example.org",
+  "fecha": "2026-12-24T19:15:33.380152+00:00",
+  "version": "0.1.0",
+  "fuentes": [
+    "--hosts"
+  ],
+  "descubiertos": [
+    "http://127.0.0.1:8080/",
+    "http://localhost:8081/",
+    "staging.example.org"
+  ],
+  "fuera_de_alcance": [
+    "staging.example.org"
+  ],
+  "hosts": [
+    {
+      "host": "http://127.0.0.1:8080/",
+      "url": "http://127.0.0.1:8080/",
+      "status": 200,
+      "title": "Intranet de pruebas",
+      "redirect": null,
+      "elapsed_ms": 4,
+      "error": null,
+      "tecnologias": [
+        "Apache/2.4.41 (Ubuntu) (server)",
+        "PHP/7.4.3 (x-powered-by)",
+        "PHP",
+        "WordPress 6.4.2 (meta generator)",
+        "WordPress",
+        "jQuery"
+      ],
+      "divulgacion": [
+        "La cabecera server expone versión: 'Apache/2.4.41 (Ubuntu)'",
+        "La cabecera x-powered-by expone versión: 'PHP/7.4.3'",
+        "La etiqueta meta generator expone versión: 'WordPress 6.4.2'"
+      ],
+      "cabeceras_faltantes": [
+        "Content-Security-Policy",
+        "X-Frame-Options",
+        "X-Content-Type-Options",
+        "Referrer-Policy",
+        "Permissions-Policy"
+      ],
+      "cookies": [
+        "Cookie `PHPSESSID`: sin HttpOnly, sin SameSite"
+      ]
+    },
+    {
+      "host": "http://localhost:8081/",
+      "url": "http://localhost:8081/",
+      "status": 200,
+      "title": "Portal seguro de pruebas",
+      "redirect": null,
+      "elapsed_ms": 2,
+      "error": null,
+      "tecnologias": [
+        "nginx (server)"
+      ],
+      "divulgacion": [],
+      "cabeceras_faltantes": [],
+      "cookies": []
+    }
+  ]
+}
