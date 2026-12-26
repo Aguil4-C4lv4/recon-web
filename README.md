@@ -75,6 +75,19 @@ recon-web -d ejemplo.com --scope-file scope.txt --json resultados.json
 | `-o, --output` | Informe Markdown (default `informe-recon.md`) |
 | `--json` | Guarda también los resultados en JSON |
 
+### Leer el informe
+
+El informe es Markdown, así que se lee mucho mejor renderizado que como texto crudo:
+
+```bash
+# En la terminal, con tablas y títulos dibujados
+sudo apt install glow
+glow informe.md
+
+# En el navegador
+pandoc informe.md -s -o informe.html && firefox informe.html
+```
+
 ## Probalo sin tocar a nadie: laboratorio local
 
 El repo trae un laboratorio con dos sitios en tu propia máquina, uno descuidado y otro bien configurado:
